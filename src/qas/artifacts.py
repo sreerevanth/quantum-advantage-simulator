@@ -27,6 +27,14 @@ def environment(config: dict) -> dict:
         import torch
 
         gpu = {"available": torch.cuda.is_available(), "cuda": torch.version.cuda}
+        if gpu["available"]:
+            props = torch.cuda.get_device_properties(0)
+            gpu.update(
+                device_name=props.name,
+                device_count=torch.cuda.device_count(),
+                total_memory_bytes=props.total_memory,
+                compute_capability=f"{props.major}.{props.minor}",
+            )
     except ImportError:
         pass
     return {

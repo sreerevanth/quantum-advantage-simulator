@@ -1,0 +1,43 @@
+{
+  "job": {
+    "kind": "scaling",
+    "qubits": 2,
+    "seed": 0,
+    "method": "autoregressive",
+    "steps": 30,
+    "device": "cuda"
+  },
+  "row": {
+    "kind": "scaling",
+    "qubits": 2,
+    "seed": 0,
+    "method": "autoregressive",
+    "steps": 30,
+    "device": "cuda",
+    "energy": -2.2337353533766837,
+    "exact_energy": -2.23606797749979,
+    "absolute_energy_error": 0.0023326241231060862,
+    "relative_energy_error": 0.0010431812210442092,
+    "fidelity": 0.9990461482823043,
+    "magnetization_error": 0.030184403538279492,
+    "transverse_magnetization_error": 0.000141232747895903,
+    "iterations": 30,
+    "parameter_count": 132,
+    "state_space_size": 4,
+    "reference_seconds": 0.0006560000038007274,
+    "method_seconds": 2.952446499999496,
+    "hamiltonian_bytes": 256,
+    "state_bytes": 64,
+    "job_id": "c121c4e9c6390414",
+    "wall_seconds": 2.9540489000064554,
+    "peak_memory_bytes": 288960512,
+    "rss_start_bytes": 275578880,
+    "memory_scope": "Process RSS sampled every 10ms; includes imported dependencies, may miss short peaks",
+    "cuda_peak_allocated_bytes": 17065984,
+    "cuda_peak_reserved_bytes": 23068672
+  },
+  "sha256": "9be0c06b46c7747a5019a78b7ae02585d3d04c7740a1f8cf41b2656a649cdf6f",
+  "checkpoints": {
+    "checkpoints/c121c4e9c6390414/model.pt": "18318bf7cea0a57435d043b5e10339a5d250905504299f91bfc10acd4b59645f"
+  }
+}

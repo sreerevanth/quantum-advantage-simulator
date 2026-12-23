@@ -12,7 +12,7 @@ import yaml
 
 from qas import artifacts, exact, metrics
 from qas.integrity import atomic_json, digest, seal, verify
-from qas.resources import MemorySampler
+from qas.resources import MemorySampler, sync_cuda
 
 
 @lru_cache(maxsize=20)
@@ -277,6 +277,9 @@ def evaluate(job, checkpoints):
         matrix = exact.hamiltonian(n)
         ground = exact.solve(matrix)[1][:, 0]
         reference_seconds = time.perf_counter() - start
+        is_gpu_scaling = job["method"] == "autoregressive" and str(job["device"]).startswith("cuda")
+        if is_gpu_scaling:
+            sync_cuda(job["device"])
         start = time.perf_counter()
         if job["method"] == "exact":
             result = dict(state=ground, iterations=1, parameter_count=0)
@@ -292,13 +295,16 @@ def evaluate(job, checkpoints):
             )
         else:
             result = variational.vqe(matrix, n, seed, depth=3, iterations=job["steps"])
+        if is_gpu_scaling:
+            sync_cuda(job["device"])
+        method_seconds = time.perf_counter() - start
         return {
             **metrics.compare(result["state"], ground, matrix, n),
             "iterations": result["iterations"],
             "parameter_count": result.get("parameter_count", 0),
             "state_space_size": 2**n,
             "reference_seconds": reference_seconds,
-            "method_seconds": time.perf_counter() - start,
+            "method_seconds": method_seconds,
             "hamiltonian_bytes": matrix.nbytes,
             "state_bytes": ground.nbytes,
         }
@@ -363,10 +369,20 @@ def run(full=False, seed=0, device="cpu", output="results/research", resume=None
             row = record["row"]
         else:
             print(f"{index + 1}/{len(jobs)} {job}", flush=True)
+            use_cuda = (
+                job["kind"] == "nqs"
+                or (job["kind"] == "scaling" and job.get("method") == "autoregressive")
+            ) and str(job.get("device", "")).startswith("cuda")
             start = time.perf_counter()
             try:
-                with MemorySampler() as memory:
+                with MemorySampler(cuda=use_cuda) as memory:
+                    if use_cuda:
+                        sync_cuda(job.get("device", "cpu"))
+                    start = time.perf_counter()
                     result = evaluate(job, checkpoints)
+                    if use_cuda:
+                        sync_cuda(job.get("device", "cpu"))
+                    wall_seconds = time.perf_counter() - start
                 peak = memory.peak
             except Exception as exc:
                 atomic_json(
@@ -378,11 +394,14 @@ def run(full=False, seed=0, device="cpu", output="results/research", resume=None
                 **job,
                 **result,
                 "job_id": key,
-                "wall_seconds": time.perf_counter() - start,
+                "wall_seconds": wall_seconds,
                 "peak_memory_bytes": peak,
                 "rss_start_bytes": memory.start,
                 "memory_scope": "Process RSS sampled every 10ms; includes imported dependencies, may miss short peaks",
             }
+            if memory.cuda_peak_allocated is not None:
+                row["cuda_peak_allocated_bytes"] = memory.cuda_peak_allocated
+                row["cuda_peak_reserved_bytes"] = memory.cuda_peak_reserved
             record = dict(
                 job=job,
                 row=row,

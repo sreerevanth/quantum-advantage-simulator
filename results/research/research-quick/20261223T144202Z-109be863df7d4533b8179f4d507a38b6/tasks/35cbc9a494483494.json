@@ -1,0 +1,41 @@
+{
+  "job": {
+    "kind": "scaling",
+    "qubits": 4,
+    "seed": 0,
+    "method": "vqe",
+    "steps": 30,
+    "device": "cuda"
+  },
+  "row": {
+    "kind": "scaling",
+    "qubits": 4,
+    "seed": 0,
+    "method": "vqe",
+    "steps": 30,
+    "device": "cuda",
+    "energy": -4.758297398562938,
+    "exact_energy": -4.758770483143634,
+    "absolute_energy_error": 0.00047308458069572623,
+    "relative_energy_error": 9.941319556626475e-05,
+    "fidelity": 0.9999126492721184,
+    "magnetization_error": 0.0017749351052396833,
+    "transverse_magnetization_error": 0.0011055996067933505,
+    "iterations": 30,
+    "parameter_count": 12,
+    "state_space_size": 16,
+    "reference_seconds": 0.002033199998550117,
+    "method_seconds": 1.2135107000067364,
+    "hamiltonian_bytes": 4096,
+    "state_bytes": 256,
+    "job_id": "35cbc9a494483494",
+    "wall_seconds": 1.2180343000072753,
+    "peak_memory_bytes": 257015808,
+    "rss_start_bytes": 256839680,
+    "memory_scope": "Process RSS sampled every 10ms; includes imported dependencies, may miss short peaks",
+    "cuda_peak_allocated_bytes": 17039360,
+    "cuda_peak_reserved_bytes": 23068672
+  },
+  "sha256": "a2b2264e661ac8616b6cfc4fa42264e241bda362918cd2b3e7657529d91d6cdc",
+  "checkpoints": {}
+}

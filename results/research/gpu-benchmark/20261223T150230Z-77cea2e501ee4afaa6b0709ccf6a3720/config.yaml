@@ -1,0 +1,50 @@
+cpu_threads: 1
+experiment_id: gpu-benchmark
+kind: cpu-vs-cuda-benchmark
+notes:
+- Fixed step count (no early stopping) for fair timing parity
+- Explicit torch.cuda.synchronize() around every timed section
+- Warm-up run recorded separately and excluded from steady-state means
+- Single-machine consumer laptop RTX 3050 (4 GB VRAM); no general advantage claim
+precision: float64/complex128
+sample_qubits:
+- 6
+- 8
+- 10
+sample_shots:
+- 10000
+- 100000
+- 500000
+seeds: &id001
+- 0
+- 1
+- 2
+steps: 150
+train_cases:
+- hidden: 16
+  qubits: 2
+  seeds: *id001
+- hidden: 16
+  qubits: 4
+  seeds: *id001
+- hidden: 16
+  qubits: 6
+  seeds: *id001
+- hidden: 16
+  qubits: 8
+  seeds: *id001
+- hidden: 16
+  qubits: 10
+  seeds: *id001
+- hidden: 64
+  qubits: 8
+  seeds:
+  - 0
+- hidden: 64
+  qubits: 10
+  seeds:
+  - 0
+- hidden: 16
+  qubits: 12
+  seeds:
+  - 0

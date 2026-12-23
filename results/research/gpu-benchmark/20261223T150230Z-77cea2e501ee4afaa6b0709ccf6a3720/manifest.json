@@ -1,0 +1,12 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "config.yaml": "a15b3c39609150ea44e88afa88cc2df670d76c558374fa33afea4e8b0c4fe503",
+    "environment.json": "fad3427a08ff9d4e9ae037030a6b30682b9665db1c708a3dd8a11bc33c11ea53",
+    "summary.csv": "9307e76f820e6b724b0cf393d2191a51d87bb8b59f6f351e419db97691501e6f",
+    "metrics.json": "627cef0fe41c9a2eef9877229e269ee6ea8d5a5656c7ea706f1169c7964b8fc7",
+    "verdict.md": "6cec31c2d67737c883e14e373edfc675985158b24ebafe80513fd6dc358a8df0",
+    "figures/cpu-vs-gpu-benchmark.png": "5fd4f60ec62093aca30580e32c38dff7dd291962f631bd2396c5c1ac9ce4397d",
+    "figures/cpu-vs-gpu-benchmark.pdf": "8ef73582ae62b562bd025e4ab87a48ac70158e2f0bee47b4c16357b46c1f49a1"
+  }
+}
