@@ -1,0 +1,68 @@
+{
+  "job": {
+    "kind": "qaoa",
+    "qubits": 3,
+    "seed": 0,
+    "family": "cycle",
+    "depth": 1,
+    "optimizer": "BFGS",
+    "iterations": 30,
+    "shots": 1000
+  },
+  "row": {
+    "kind": "qaoa",
+    "qubits": 3,
+    "seed": 0,
+    "family": "cycle",
+    "depth": 1,
+    "optimizer": "BFGS",
+    "iterations": 4,
+    "shots": 1000,
+    "parameters": [
+      0.6154786759812776,
+      0.30773989259254825
+    ],
+    "parameter_count": 2,
+    "finite_shot_evaluation": {
+      "shots": 1000,
+      "expected_cut": 2.0,
+      "variance": 0.0
+    },
+    "expected_cut": 1.9999999999984692,
+    "exact_cut": 2,
+    "approximation_ratio": 0.9999999999992346,
+    "history": [
+      1.9992244351005852,
+      1.999943402520596,
+      1.9999999192865912,
+      1.9999999999984692
+    ],
+    "function_evaluations": 21,
+    "budget_semantics": "COBYLA max function evaluations; BFGS/Nelder-Mead max iterations",
+    "gate_count": 9,
+    "circuit_depth_upper_bound": 5,
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully.",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "job_id": "b38539e4e8291fa6",
+    "wall_seconds": 0.03769029999966733,
+    "peak_memory_bytes": 95883264,
+    "rss_start_bytes": 95842304,
+    "memory_scope": "Process RSS sampled every 10ms; includes imported dependencies, may miss short peaks"
+  },
+  "sha256": "46e585fc9ee6534e641e8d0705cd1a1d05f12f9b53e0a8effd80ed84a99dbf67",
+  "checkpoints": {}
+}

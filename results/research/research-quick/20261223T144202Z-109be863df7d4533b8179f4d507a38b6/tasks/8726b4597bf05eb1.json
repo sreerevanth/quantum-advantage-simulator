@@ -1,0 +1,46 @@
+{
+  "job": {
+    "kind": "chemistry",
+    "qubits": 4,
+    "seed": 0,
+    "distance": 1.4
+  },
+  "row": {
+    "kind": "chemistry",
+    "qubits": 4,
+    "seed": 0,
+    "distance": 1.4,
+    "energy": -1.1372759438392817,
+    "exact_energy": -1.137275943839281,
+    "absolute_energy_error": 6.661338147750939e-16,
+    "fidelity": 1.0,
+    "hartree_fock_energy": -1.1167143252241285,
+    "distance_bohr": 1.4,
+    "basis": "STO-3G",
+    "mapping": "Jordan-Wigner",
+    "electrons": 2,
+    "spin_orbitals": 4,
+    "active_space": "all two spatial orbitals; two-electron sector",
+    "units": "Hartree",
+    "reference": "PennyLane differentiable HF integrals + NumPy sector diagonalization",
+    "ansatz": "HF |1100> + particle-conserving DoubleExcitation",
+    "parameters": [
+      0.22591119286368005
+    ],
+    "iterations": 4,
+    "optimizer_success": true,
+    "history": [
+      -1.1365619891220031,
+      -1.137275884143679,
+      -1.1372759438392759,
+      -1.1372759438392817
+    ],
+    "job_id": "8726b4597bf05eb1",
+    "wall_seconds": 1.2903284000058193,
+    "peak_memory_bytes": 276414464,
+    "rss_start_bytes": 96690176,
+    "memory_scope": "Process RSS sampled every 10ms; includes imported dependencies, may miss short peaks"
+  },
+  "sha256": "9d06685cc5d627fcb9af88a842d47b859469ced3fcfafdacafc5cf8cda32ead5",
+  "checkpoints": {}
+}

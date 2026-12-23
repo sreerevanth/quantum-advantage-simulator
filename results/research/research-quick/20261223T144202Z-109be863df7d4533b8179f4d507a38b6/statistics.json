@@ -1,0 +1,1019 @@
+[
+  {
+    "group": {
+      "kind": "nqs",
+      "model": "tfim",
+      "optimizer": "Adam",
+      "qubits": 2
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 7.524796738156425e-06,
+        "std": null,
+        "median": 7.524796738156425e-06,
+        "minimum": 7.524796738156425e-06,
+        "maximum": 7.524796738156425e-06,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 0.9999976260033293,
+        "std": null,
+        "median": 0.9999976260033293,
+        "minimum": 0.9999976260033293,
+        "maximum": 0.9999976260033293,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 44.32464159998926,
+        "std": null,
+        "median": 44.32464159998926,
+        "minimum": 44.32464159998926,
+        "maximum": 44.32464159998926,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 681123840.0,
+        "std": null,
+        "median": 681123840.0,
+        "minimum": 681123840.0,
+        "maximum": 681123840.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "nqs",
+      "model": "heisenberg",
+      "optimizer": "Adam",
+      "qubits": 2
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0040478246992656786,
+        "std": null,
+        "median": 0.0040478246992656786,
+        "minimum": 0.0040478246992656786,
+        "maximum": 0.0040478246992656786,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 0.9989880438251836,
+        "std": null,
+        "median": 0.9989880438251836,
+        "minimum": 0.9989880438251836,
+        "maximum": 0.9989880438251836,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 1.0378970000019763,
+        "std": null,
+        "median": 1.0378970000019763,
+        "minimum": 1.0378970000019763,
+        "maximum": 1.0378970000019763,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 515534848.0,
+        "std": null,
+        "median": 515534848.0,
+        "minimum": 515534848.0,
+        "maximum": 515534848.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "nqs",
+      "model": "complex",
+      "optimizer": "Adam",
+      "qubits": 2
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 5.543363193361017e-06,
+        "std": null,
+        "median": 5.543363193361017e-06,
+        "minimum": 5.543363193361017e-06,
+        "maximum": 5.543363193361017e-06,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 0.9999978608239632,
+        "std": null,
+        "median": 0.9999978608239632,
+        "minimum": 0.9999978608239632,
+        "maximum": 0.9999978608239632,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.9709774000075413,
+        "std": null,
+        "median": 0.9709774000075413,
+        "minimum": 0.9709774000075413,
+        "maximum": 0.9709774000075413,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 515727360.0,
+        "std": null,
+        "median": 515727360.0,
+        "minimum": 515727360.0,
+        "maximum": 515727360.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "depth": 3,
+      "kind": "vqe",
+      "optimizer": "BFGS",
+      "qubits": 2,
+      "variant": "locked"
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0,
+        "std": null,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 1.0,
+        "std": null,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 51.11862310000288,
+        "std": null,
+        "median": 51.11862310000288,
+        "minimum": 51.11862310000288,
+        "maximum": 51.11862310000288,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 523358208.0,
+        "std": null,
+        "median": 523358208.0,
+        "minimum": 523358208.0,
+        "maximum": 523358208.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": 1.0,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "depth": 4,
+      "kind": "vqe",
+      "optimizer": "BFGS",
+      "qubits": 2,
+      "variant": "problem"
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0,
+        "std": null,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 1.0,
+        "std": null,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 1.0869336999894585,
+        "std": null,
+        "median": 1.0869336999894585,
+        "minimum": 1.0869336999894585,
+        "maximum": 1.0869336999894585,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 95318016.0,
+        "std": null,
+        "median": 95318016.0,
+        "minimum": 95318016.0,
+        "maximum": 95318016.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": 1.0,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "extrapolation": "linear",
+      "kind": "mitigation",
+      "probability": 0.02,
+      "qubits": 2,
+      "shots": 100
+    },
+    "statistics": {
+      "raw_error": {
+        "count": 1,
+        "mean": 0.19619628205184947,
+        "std": null,
+        "median": 0.19619628205184947,
+        "minimum": 0.19619628205184947,
+        "maximum": 0.19619628205184947,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "mitigated_error": {
+        "count": 1,
+        "mean": 0.0711962820518488,
+        "std": null,
+        "median": 0.0711962820518488,
+        "minimum": 0.0711962820518488,
+        "maximum": 0.0711962820518488,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "equal_budget_raw_error": {
+        "count": 1,
+        "mean": 0.14952961538518283,
+        "std": null,
+        "median": 0.14952961538518283,
+        "minimum": 0.14952961538518283,
+        "maximum": 0.14952961538518283,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.5196623999945587,
+        "std": null,
+        "median": 0.5196623999945587,
+        "minimum": 0.5196623999945587,
+        "maximum": 0.5196623999945587,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 96976896.0,
+        "std": null,
+        "median": 96976896.0,
+        "minimum": 96976896.0,
+        "maximum": 96976896.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": 1.0
+  },
+  {
+    "group": {
+      "extrapolation": "richardson",
+      "kind": "mitigation",
+      "probability": 0.02,
+      "qubits": 2,
+      "shots": 100
+    },
+    "statistics": {
+      "raw_error": {
+        "count": 1,
+        "mean": 0.19619628205184947,
+        "std": null,
+        "median": 0.19619628205184947,
+        "minimum": 0.19619628205184947,
+        "maximum": 0.19619628205184947,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "mitigated_error": {
+        "count": 1,
+        "mean": 0.02369628205184915,
+        "std": null,
+        "median": 0.02369628205184915,
+        "minimum": 0.02369628205184915,
+        "maximum": 0.02369628205184915,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "equal_budget_raw_error": {
+        "count": 1,
+        "mean": 0.14952961538518283,
+        "std": null,
+        "median": 0.14952961538518283,
+        "minimum": 0.14952961538518283,
+        "maximum": 0.14952961538518283,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.04502140000113286,
+        "std": null,
+        "median": 0.04502140000113286,
+        "minimum": 0.04502140000113286,
+        "maximum": 0.04502140000113286,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 97136640.0,
+        "std": null,
+        "median": 97136640.0,
+        "minimum": 97136640.0,
+        "maximum": 97136640.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": 1.0
+  },
+  {
+    "group": {
+      "depth": 1,
+      "family": "path",
+      "kind": "qaoa",
+      "optimizer": "BFGS",
+      "qubits": 3,
+      "shots": 1000
+    },
+    "statistics": {
+      "approximation_ratio": {
+        "count": 1,
+        "mean": 0.8247595264191607,
+        "std": null,
+        "median": 0.8247595264191607,
+        "minimum": 0.8247595264191607,
+        "maximum": 0.8247595264191607,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.16359179999562912,
+        "std": null,
+        "median": 0.16359179999562912,
+        "minimum": 0.16359179999562912,
+        "maximum": 0.16359179999562912,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 95801344.0,
+        "std": null,
+        "median": 95801344.0,
+        "minimum": 95801344.0,
+        "maximum": 95801344.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "depth": 1,
+      "family": "cycle",
+      "kind": "qaoa",
+      "optimizer": "BFGS",
+      "qubits": 3,
+      "shots": 1000
+    },
+    "statistics": {
+      "approximation_ratio": {
+        "count": 1,
+        "mean": 0.9999999999992346,
+        "std": null,
+        "median": 0.9999999999992346,
+        "minimum": 0.9999999999992346,
+        "maximum": 0.9999999999992346,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.03769029999966733,
+        "std": null,
+        "median": 0.03769029999966733,
+        "minimum": 0.03769029999966733,
+        "maximum": 0.03769029999966733,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 95883264.0,
+        "std": null,
+        "median": 95883264.0,
+        "minimum": 95883264.0,
+        "maximum": 95883264.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "depth": 1,
+      "family": "random",
+      "kind": "qaoa",
+      "optimizer": "BFGS",
+      "qubits": 3,
+      "shots": 1000
+    },
+    "statistics": {
+      "approximation_ratio": {
+        "count": 1,
+        "mean": 0.8247595264191607,
+        "std": null,
+        "median": 0.8247595264191607,
+        "minimum": 0.8247595264191607,
+        "maximum": 0.8247595264191607,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.033259899995755404,
+        "std": null,
+        "median": 0.033259899995755404,
+        "minimum": 0.033259899995755404,
+        "maximum": 0.033259899995755404,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 95948800.0,
+        "std": null,
+        "median": 95948800.0,
+        "minimum": 95948800.0,
+        "maximum": 95948800.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "depth": 1,
+      "family": "dense",
+      "kind": "qaoa",
+      "optimizer": "BFGS",
+      "qubits": 3,
+      "shots": 1000
+    },
+    "statistics": {
+      "approximation_ratio": {
+        "count": 1,
+        "mean": 0.999999999999182,
+        "std": null,
+        "median": 0.999999999999182,
+        "minimum": 0.999999999999182,
+        "maximum": 0.999999999999182,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.03448430000571534,
+        "std": null,
+        "median": 0.03448430000571534,
+        "minimum": 0.03448430000571534,
+        "maximum": 0.03448430000571534,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 95973376.0,
+        "std": null,
+        "median": 95973376.0,
+        "minimum": 95973376.0,
+        "maximum": 95973376.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "discovery",
+      "objective": "fidelity",
+      "qubits": 2,
+      "target": "bell"
+    },
+    "statistics": {
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.296777600000496,
+        "std": null,
+        "median": 0.296777600000496,
+        "minimum": 0.296777600000496,
+        "maximum": 0.296777600000496,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 96399360.0,
+        "std": null,
+        "median": 96399360.0,
+        "minimum": 96399360.0,
+        "maximum": 96399360.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "discovery",
+      "objective": "fidelity",
+      "qubits": 3,
+      "target": "ghz"
+    },
+    "statistics": {
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.3304716999991797,
+        "std": null,
+        "median": 0.3304716999991797,
+        "minimum": 0.3304716999991797,
+        "maximum": 0.3304716999991797,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 96669696.0,
+        "std": null,
+        "median": 96669696.0,
+        "minimum": 96669696.0,
+        "maximum": 96669696.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "discovery",
+      "objective": "fidelity",
+      "qubits": 3,
+      "target": "cluster"
+    },
+    "statistics": {
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.11607509999885224,
+        "std": null,
+        "median": 0.11607509999885224,
+        "minimum": 0.11607509999885224,
+        "maximum": 0.11607509999885224,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 96706560.0,
+        "std": null,
+        "median": 96706560.0,
+        "minimum": 96706560.0,
+        "maximum": 96706560.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "distance": 1.4,
+      "kind": "chemistry",
+      "qubits": 4
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 6.661338147750939e-16,
+        "std": null,
+        "median": 6.661338147750939e-16,
+        "minimum": 6.661338147750939e-16,
+        "maximum": 6.661338147750939e-16,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 1.0,
+        "std": null,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 1.2903284000058193,
+        "std": null,
+        "median": 1.2903284000058193,
+        "minimum": 1.2903284000058193,
+        "maximum": 1.2903284000058193,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 276414464.0,
+        "std": null,
+        "median": 276414464.0,
+        "minimum": 276414464.0,
+        "maximum": 276414464.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "scaling",
+      "method": "exact",
+      "qubits": 2
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0,
+        "std": null,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 1.0,
+        "std": null,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.10109749999537598,
+        "std": null,
+        "median": 0.10109749999537598,
+        "minimum": 0.10109749999537598,
+        "maximum": 0.10109749999537598,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 276348928.0,
+        "std": null,
+        "median": 276348928.0,
+        "minimum": 276348928.0,
+        "maximum": 276348928.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "scaling",
+      "method": "autoregressive",
+      "qubits": 2
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0023326241231060862,
+        "std": null,
+        "median": 0.0023326241231060862,
+        "minimum": 0.0023326241231060862,
+        "maximum": 0.0023326241231060862,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 0.9990461482823043,
+        "std": null,
+        "median": 0.9990461482823043,
+        "minimum": 0.9990461482823043,
+        "maximum": 0.9990461482823043,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 2.9540489000064554,
+        "std": null,
+        "median": 2.9540489000064554,
+        "minimum": 2.9540489000064554,
+        "maximum": 2.9540489000064554,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 288960512.0,
+        "std": null,
+        "median": 288960512.0,
+        "minimum": 288960512.0,
+        "maximum": 288960512.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "scaling",
+      "method": "vqe",
+      "qubits": 2
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0,
+        "std": null,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 1.0,
+        "std": null,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.1754949000023771,
+        "std": null,
+        "median": 0.1754949000023771,
+        "minimum": 0.1754949000023771,
+        "maximum": 0.1754949000023771,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 288366592.0,
+        "std": null,
+        "median": 288366592.0,
+        "minimum": 288366592.0,
+        "maximum": 288366592.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "scaling",
+      "method": "exact",
+      "qubits": 4
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.0,
+        "std": null,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 1.0,
+        "std": null,
+        "median": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.0036720999924000353,
+        "std": null,
+        "median": 0.0036720999924000353,
+        "minimum": 0.0036720999924000353,
+        "maximum": 0.0036720999924000353,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 288395264.0,
+        "std": null,
+        "median": 288395264.0,
+        "minimum": 288395264.0,
+        "maximum": 288395264.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "scaling",
+      "method": "autoregressive",
+      "qubits": 4
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.014633399011379389,
+        "std": null,
+        "median": 0.014633399011379389,
+        "minimum": 0.014633399011379389,
+        "maximum": 0.014633399011379389,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 0.9894898959408752,
+        "std": null,
+        "median": 0.9894898959408752,
+        "minimum": 0.9894898959408752,
+        "maximum": 0.9894898959408752,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 0.9894696999981534,
+        "std": null,
+        "median": 0.9894696999981534,
+        "minimum": 0.9894696999981534,
+        "maximum": 0.9894696999981534,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 297578496.0,
+        "std": null,
+        "median": 297578496.0,
+        "minimum": 297578496.0,
+        "maximum": 297578496.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  },
+  {
+    "group": {
+      "kind": "scaling",
+      "method": "vqe",
+      "qubits": 4
+    },
+    "statistics": {
+      "absolute_energy_error": {
+        "count": 1,
+        "mean": 0.00047308458069572623,
+        "std": null,
+        "median": 0.00047308458069572623,
+        "minimum": 0.00047308458069572623,
+        "maximum": 0.00047308458069572623,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "fidelity": {
+        "count": 1,
+        "mean": 0.9999126492721184,
+        "std": null,
+        "median": 0.9999126492721184,
+        "minimum": 0.9999126492721184,
+        "maximum": 0.9999126492721184,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "wall_seconds": {
+        "count": 1,
+        "mean": 1.2180343000072753,
+        "std": null,
+        "median": 1.2180343000072753,
+        "minimum": 1.2180343000072753,
+        "maximum": 1.2180343000072753,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      },
+      "peak_memory_bytes": {
+        "count": 1,
+        "mean": 257015808.0,
+        "std": null,
+        "median": 257015808.0,
+        "minimum": 257015808.0,
+        "maximum": 257015808.0,
+        "mean_ci95": null,
+        "interval_assumption": "Student-t interval for independent seed means; approximate at small n, not uncertainty of exact reference"
+      }
+    },
+    "success_rate": null,
+    "mitigation_help_rate": null
+  }
+]

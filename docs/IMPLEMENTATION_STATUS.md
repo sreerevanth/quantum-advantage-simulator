@@ -15,7 +15,7 @@ The baseline contained only README and LICENSE. Historical evidence and all eigh
 | Circuit discovery | VALIDATED | matched budgets, mutation/crossover/elitism, multiple targets/objectives, Pareto, resume |
 | H2 | VALIDATED | STO-3G, Jordan–Wigner, two-electron reference and excitation VQE |
 | Scaling | IMPLEMENTED | recorded practical CPU study; no extrapolated advantage |
-| GPU | IMPLEMENTED / NOT EXECUTED | CPU and unavailable-device paths tested; CUDA hardware absent |
+| GPU | EXECUTED / BENCHMARKED (NQS) | RTX 3050 Laptop GPU (CUDA 12.6, `float64/complex128`): CUDA quick suite (21/21) and CPU vs. CUDA NQS benchmark (`n=2–12` training + sampling) verified; circuits/references remain CPU |
 | IBM | IMPLEMENTED / BLOCKED | simulator/mocks; credentials/access absent |
 | Suite/resume/integrity | VALIDATED | per-task persistence, internal NQS/search resume, sealed SHA-256 evidence |
 | API/dashboard | VALIDATED | read-only artifacts, research views, malformed/path/duplicate/checksum cases |
